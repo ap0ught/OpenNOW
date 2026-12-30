@@ -3,7 +3,7 @@
 #include "media/MediaPaths.h"
 
 #ifndef OPENNOW_VERSION
-#define OPENNOW_VERSION "1.0.0"
+#define OPENNOW_VERSION "1.0.8"
 #endif
 
 #include <QDateTime>
